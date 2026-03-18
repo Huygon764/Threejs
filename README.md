@@ -1,36 +1,43 @@
-This is a [Next.js](https://nextjs.org) project bootstrapped with [`create-next-app`](https://nextjs.org/docs/app/api-reference/cli/create-next-app).
+# Three.js Playground
 
-## Getting Started
+A collection of React Three Fiber examples, from basic concepts to advanced techniques.
 
-First, run the development server:
+## Setup
 
 ```bash
+npm install
 npm run dev
-# or
-yarn dev
-# or
-pnpm dev
-# or
-bun dev
 ```
 
-Open [http://localhost:3000](http://localhost:3000) with your browser to see the result.
+Open [http://localhost:3000](http://localhost:3000) to see the example gallery.
 
-You can start editing the page by modifying `app/page.tsx`. The page auto-updates as you edit the file.
+## Examples
 
-This project uses [`next/font`](https://nextjs.org/docs/app/building-your-application/optimizing/fonts) to automatically optimize and load [Geist](https://vercel.com/font), a new font family for Vercel.
+### Basic
+- **01 - Hello Cube**: Spinning cube with color and speed controls
+- **02 - Geometries**: Box, Sphere, Torus, Cone, Cylinder, and more
+- **03 - Materials**: Comparing Basic, Lambert, Phong, Standard materials
+- **04 - Lighting**: Ambient, Point, Directional, Spot lights
 
-## Learn More
+### Intermediate
+- **05 - Textures**: Procedural textures with normal maps
+- **06 - Load Model**: Loading GLTF/GLB models
+- **07 - Animation**: Position, rotation, scale animation with useFrame
+- **08 - Camera Controls**: OrbitControls with zoom, pan, rotate
+- **09 - Responsive**: Viewport-adaptive 3D scenes
 
-To learn more about Next.js, take a look at the following resources:
+### Advanced
+- **10 - Physics**: Rigid body physics with Rapier
+- **11 - Particles**: Snow and star particle systems
+- **12 - Post Processing**: Bloom, Vignette, Chromatic Aberration
+- **13 - Shaders**: Custom vertex/fragment shaders
+- **14 - Environment**: HDR environment maps and reflections
 
-- [Next.js Documentation](https://nextjs.org/docs) - learn about Next.js features and API.
-- [Learn Next.js](https://nextjs.org/learn) - an interactive Next.js tutorial.
+## Tech Stack
 
-You can check out [the Next.js GitHub repository](https://github.com/vercel/next.js) - your feedback and contributions are welcome!
-
-## Deploy on Vercel
-
-The easiest way to deploy your Next.js app is to use the [Vercel Platform](https://vercel.com/new?utm_medium=default-template&filter=next.js&utm_source=create-next-app&utm_campaign=create-next-app-readme) from the creators of Next.js.
-
-Check out our [Next.js deployment documentation](https://nextjs.org/docs/app/building-your-application/deploying) for more details.
+- Next.js 15 (App Router) + TypeScript
+- React Three Fiber + Drei
+- Leva (debug UI)
+- @react-three/rapier (physics)
+- @react-three/postprocessing (effects)
+- Tailwind CSS
