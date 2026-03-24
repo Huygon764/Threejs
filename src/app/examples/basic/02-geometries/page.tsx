@@ -31,7 +31,7 @@ function GeometryDisplay() {
       case "Box":
         return <boxGeometry args={[2, 2, 2]} />;
       case "Sphere":
-        return <sphereGeometry args={[1.5, 32, 32]} />;
+        return <sphereGeometry args={[1.5, 27,27]} />;
       case "Torus":
         return <torusGeometry args={[1.2, 0.5, 16, 100]} />;
       case "Cone":
